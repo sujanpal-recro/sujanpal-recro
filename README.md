@@ -82,20 +82,16 @@ React Native
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,yarn" />
 </p>
 
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=palsujan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=palsujan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palsujan&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=palsujan&theme=tokyonight&hide_border=true" />
+  <img width="60%" src="https://streak-stats.demolab.com?user=palsujan&theme=tokyonight&hide_border=true" />
 </p>
-
----
 
 ## 🌐 Portfolio
 
