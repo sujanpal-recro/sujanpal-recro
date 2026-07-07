@@ -1,16 +1,150 @@
-## Hi there 👋
+<!-- Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=220&section=header&text=Sujan%20Pal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20|%20React%20|%20Next.js%20|%20React%20Native&descAlignY=60&descSize=18"/>
+</p>
 
-<!--
-**sujanpal-recro/sujanpal-recro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Sujan Pal</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Frontend Developer with 5+ years of experience building scalable, high-performance web & mobile applications using modern JavaScript technologies.
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<a href="https://www.sujanpal.in" target="_blank">
+<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Website-2563EB?style=for-the-badge" />
+</a>
+
+<a href="mailto:sujanpal79@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/sujan-pal-62105b170" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://twitter.com/sujan320" target="_blank">
+<img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter" />
+</a>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=palsujan&label=Profile%20Views&color=2563EB&style=flat-square" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 💬 Ask me about **React, React Native, JavaScript, TypeScript, HTML5, CSS3 & SCSS**
+- ⚡ Passionate about building reusable UI components and scalable frontend architectures
+- 📍 Based in **Bengaluru, India**
+
+---
+
+## 🚀 Products I've Worked On
+
+| Product | Domain |
+|---------|--------|
+| 🎓 Allen Digital | EdTech |
+
+---
+
+## 💼 Current Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,html,css" />
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,sass" />
+</p>
+
+### Mobile
+
+<p>
+<img src="https://skillicons.dev/icons?i=react" />
+React Native
+</p>
+
+### Backend & APIs
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,firebase" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,yarn" />
+</p>
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=palsujan&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palsujan&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img width="97%" src="https://github-readme-streak-stats.herokuapp.com/?user=palsujan&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🌐 Portfolio
+
+<p align="center">
+
+### **https://www.sujanpal.in**
+
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+
+<a href="https://linkedin.com/in/sujan-pal-62105b170">
+<img src="https://skillicons.dev/icons?i=linkedin" width="55"/>
+</a>
+
+<a href="mailto:sujanpal79@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="55"/>
+</a>
+
+<a href="https://twitter.com/sujan320">
+<img src="https://skillicons.dev/icons?i=twitter" width="55"/>
+</a>
+
+<a href="https://instagram.com/sohayok33">
+<img src="https://skillicons.dev/icons?i=instagram" width="55"/>
+</a>
+
+<a href="https://www.sujanpal.in">
+<img src="https://img.icons8.com/fluency/48/domain.png"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+<i>"Building fast, scalable, and user-centric digital experiences."</i>
+</p>
+
+<!-- Footer -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=120&section=footer"/>
+</p>
