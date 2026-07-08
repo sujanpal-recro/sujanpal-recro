@@ -6,7 +6,7 @@
 <h1 align="center">Hi 👋, I'm Sujan Pal</h1>
 
 <h3 align="center">
-Frontend Developer with 5+ years of experience building scalable, high-performance web & mobile applications using modern JavaScript technologies.
+Frontend Developer with experience building scalable, high-performance web & mobile applications using modern JavaScript technologies.
 </h3>
 
 <p align="center">
@@ -28,7 +28,7 @@ Frontend Developer with 5+ years of experience building scalable, high-performan
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=palsujan&label=Profile%20Views&color=2563EB&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=sujanpal-recro&label=Profile%20Views&color=2563EB&style=flat-square" />
 </p>
 
 ---
@@ -85,12 +85,12 @@ React Native
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=palsujan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palsujan&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sujanpal-recro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujanpal-recro&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=palsujan&theme=tokyonight&hide_border=true" />
+  <img width="60%" src="https://streak-stats.demolab.com?user=sujanpal-recro&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🌐 Portfolio
